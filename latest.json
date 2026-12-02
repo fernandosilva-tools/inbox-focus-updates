@@ -1,10 +1,11 @@
 {
-  "version": "0.2.32",
-  "published": "2026-11-28",
+  "version": "0.2.33",
+  "published": "2026-12-02",
   "notes": [
-    "Na app em inglês, o aviso de resposta editada passa a aparecer em inglês, e o Sugestão abre a página de pedidos na língua da app",
-    "Na app em inglês, o aviso de resposta editada (\"Use the new one\") passa a aparecer em inglês",
-    "O Sugestão abre a página de pedidos na língua da app"
+    "Criar rascunho (responder a todos) e Abrir no Outlook passam a usar a tua última resposta quando é ela a mensagem mais recente da conversa",
+    "Abrir no Outlook passa a abrir a tua última resposta quando é ela a mensagem mais recente da conversa (antes abria o último email recebido), nas duas versões. Testes",
+    "Criar rascunho (responder a todos) passa a ficar em cima da tua última resposta quando ela é a mensagem mais recente da conversa, com o histórico todo",
+    "Só ao remetente continua a responder a quem te escreveu. Testes"
   ],
   "engine": "e3022b26dd38"
 }
