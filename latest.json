@@ -1,10 +1,9 @@
 {
-  "version": "0.2.34",
+  "version": "0.2.35",
   "published": "2026-12-09",
   "notes": [
-    "Na versão do Claude, podes colar as tuas assinaturas nas Configurações (com formatação e imagens) e escolher a que vai por defeito no fim de cada rascunho",
-    "Versão do Claude: assinatura nos rascunhos. Em Configurações > Assinatura nos rascunhos colas uma ou mais assinaturas (com formatação e imagens) e escolhes a que vai por defeito",
-    "Entra no fim de cada rascunho, por baixo da resposta, e a linha só com o nome deixa de ir. O HTML colado é limpo (sem scripts nem eventos). Ajuda PT/EN, guia e testes"
+    "Botão Apagar em cada email: depois de confirmares, vai para os Itens Eliminados do Outlook e dá para desfazer",
+    "Apagar em cada email (na linha e no email aberto), nas duas versões e na demo: pede confirmação, marca como feito e move os emails recebidos para os Itens Eliminados, com Desfazer no aviso e no Histórico. Na versão do Claude, se o Microsoft 365 não deixar usar os Itens Eliminados"
   ],
   "engine": "e3022b26dd38"
 }
