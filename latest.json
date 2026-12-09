@@ -1,9 +1,11 @@
 {
-  "version": "0.2.35",
+  "version": "0.2.36",
   "published": "2026-12-09",
   "notes": [
-    "Botão Apagar em cada email: depois de confirmares, vai para os Itens Eliminados do Outlook e dá para desfazer",
-    "Apagar em cada email (na linha e no email aberto), nas duas versões e na demo: pede confirmação, marca como feito e move os emails recebidos para os Itens Eliminados, com Desfazer no aviso e no Histórico. Na versão do Claude, se o Microsoft 365 não deixar usar os Itens Eliminados"
+    "As respostas automáticas (ausência, férias) deixam de contar como resposta: ficam apagadas na conversa e o rascunho e a IA usam a última mensagem a sério",
+    "Ignorar esta mensagem faz o mesmo à mão, com Desfazer",
+    "Respostas automáticas (ausência, férias) deixam de contar como resposta: ficam apagadas na conversa, com a etiqueta resposta automática, e o rascunho, o \"a responder\", a prioridade e a IA usam a última mensagem a sério. Ignorar esta mensagem faz o mesmo à mão a qualquer email rec",
+    "Ajuda, guia e testes"
   ],
   "engine": "e3022b26dd38"
 }
