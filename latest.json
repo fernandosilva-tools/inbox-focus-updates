@@ -1,9 +1,9 @@
 {
-  "version": "0.2.37",
+  "version": "0.2.38",
   "published": "2026-12-09",
   "notes": [
-    "Criar rascunho e Abrir no Outlook ignoram as respostas automáticas logo a seguir a atualizares a app, sem esperar pelo Atualizar seguinte",
-    "Criar rascunho e Abrir no Outlook passam a ignorar as respostas automáticas logo depois de atualizares a app, sem esperar pelo Atualizar seguinte: escolhem a última mensagem a sério lendo a conversa (só ao remetente responde a quem escreveu a sério por último). Testes"
+    "Ao atualizar a app, as conversas reagrupam-se logo sem as respostas automáticas: uma conversa cujo último email era um Automatic reply deixa de ficar como ruído",
+    "Ao atualizar a app, as conversas reagrupam-se logo sem as respostas automáticas: uma conversa cujo último email era um \"Automatic reply\" deixa de ficar como ruído e volta ao estado certo, sem esperar pelo Atualizar. Testes"
   ],
   "engine": "e3022b26dd38"
 }
