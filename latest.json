@@ -1,11 +1,10 @@
 {
-  "version": "0.2.33",
-  "published": "2026-12-02",
+  "version": "0.2.34",
+  "published": "2026-12-09",
   "notes": [
-    "Criar rascunho (responder a todos) e Abrir no Outlook passam a usar a tua última resposta quando é ela a mensagem mais recente da conversa",
-    "Abrir no Outlook passa a abrir a tua última resposta quando é ela a mensagem mais recente da conversa (antes abria o último email recebido), nas duas versões. Testes",
-    "Criar rascunho (responder a todos) passa a ficar em cima da tua última resposta quando ela é a mensagem mais recente da conversa, com o histórico todo",
-    "Só ao remetente continua a responder a quem te escreveu. Testes"
+    "Na versão do Claude, podes colar as tuas assinaturas nas Configurações (com formatação e imagens) e escolher a que vai por defeito no fim de cada rascunho",
+    "Versão do Claude: assinatura nos rascunhos. Em Configurações > Assinatura nos rascunhos colas uma ou mais assinaturas (com formatação e imagens) e escolhes a que vai por defeito",
+    "Entra no fim de cada rascunho, por baixo da resposta, e a linha só com o nome deixa de ir. O HTML colado é limpo (sem scripts nem eventos). Ajuda PT/EN, guia e testes"
   ],
   "engine": "e3022b26dd38"
 }
