@@ -1,11 +1,9 @@
 {
-  "version": "0.2.36",
+  "version": "0.2.37",
   "published": "2026-12-09",
   "notes": [
-    "As respostas automáticas (ausência, férias) deixam de contar como resposta: ficam apagadas na conversa e o rascunho e a IA usam a última mensagem a sério",
-    "Ignorar esta mensagem faz o mesmo à mão, com Desfazer",
-    "Respostas automáticas (ausência, férias) deixam de contar como resposta: ficam apagadas na conversa, com a etiqueta resposta automática, e o rascunho, o \"a responder\", a prioridade e a IA usam a última mensagem a sério. Ignorar esta mensagem faz o mesmo à mão a qualquer email rec",
-    "Ajuda, guia e testes"
+    "Criar rascunho e Abrir no Outlook ignoram as respostas automáticas logo a seguir a atualizares a app, sem esperar pelo Atualizar seguinte",
+    "Criar rascunho e Abrir no Outlook passam a ignorar as respostas automáticas logo depois de atualizares a app, sem esperar pelo Atualizar seguinte: escolhem a última mensagem a sério lendo a conversa (só ao remetente responde a quem escreveu a sério por último). Testes"
   ],
   "engine": "e3022b26dd38"
 }
