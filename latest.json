@@ -1,9 +1,10 @@
 {
-  "version": "0.2.39",
+  "version": "0.2.40",
   "published": "2026-12-10",
   "notes": [
-    "Quando respondeste por último, o topo da linha mostra o início da tua resposta (Última mensagem · tu) em vez do email recebido antes dela",
-    "Quando respondeste por último, o topo da linha mostra o início da tua resposta (Última mensagem · tu), sem saudação nem despedida, em vez do resumo do email recebido antes dela. Nas duas versões",
+    "Quando respondeste por último, o topo da linha é uma frase da IA sobre o que respondeste (Última mensagem · tu), como nos outros emails",
+    "Quando respondeste por último, o topo da linha passa a ser uma frase da IA sobre o que respondeste (Última mensagem · tu), como no resto dos emails, e não o texto da tua resposta",
+    "As análises feitas antes da tua resposta são refeitas. Nas duas versões e na demo",
     "Ajuda e testes"
   ],
   "engine": "e3022b26dd38"
