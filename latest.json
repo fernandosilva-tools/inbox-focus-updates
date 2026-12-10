@@ -1,9 +1,10 @@
 {
-  "version": "0.2.38",
-  "published": "2026-12-09",
+  "version": "0.2.39",
+  "published": "2026-12-10",
   "notes": [
-    "Ao atualizar a app, as conversas reagrupam-se logo sem as respostas automáticas: uma conversa cujo último email era um Automatic reply deixa de ficar como ruído",
-    "Ao atualizar a app, as conversas reagrupam-se logo sem as respostas automáticas: uma conversa cujo último email era um \"Automatic reply\" deixa de ficar como ruído e volta ao estado certo, sem esperar pelo Atualizar. Testes"
+    "Quando respondeste por último, o topo da linha mostra o início da tua resposta (Última mensagem · tu) em vez do email recebido antes dela",
+    "Quando respondeste por último, o topo da linha mostra o início da tua resposta (Última mensagem · tu), sem saudação nem despedida, em vez do resumo do email recebido antes dela. Nas duas versões",
+    "Ajuda e testes"
   ],
   "engine": "e3022b26dd38"
 }
