@@ -1,11 +1,11 @@
 {
-  "version": "0.2.40",
-  "published": "2026-12-10",
+  "version": "0.2.41",
+  "published": "2026-12-14",
   "notes": [
-    "Quando respondeste por último, o topo da linha é uma frase da IA sobre o que respondeste (Última mensagem · tu), como nos outros emails",
-    "Quando respondeste por último, o topo da linha passa a ser uma frase da IA sobre o que respondeste (Última mensagem · tu), como no resto dos emails, e não o texto da tua resposta",
-    "As análises feitas antes da tua resposta são refeitas. Nas duas versões e na demo",
-    "Ajuda e testes"
+    "Nas Configurações, Trazer dados de outra instalação: exporta o que é teu (feitos, adiados, notas, tarefas, watchlist) e as configurações, e importa-o noutra, por exemplo da app do PC para a versão do Claude, com Desfazer",
+    "Trazer dados de outra instalação (Configurações): Exportar guarda um ficheiro com o que é teu (feitos, adiados, notas, tarefas, watchlist, nível, emails relacionados, mensagens ignoradas) e as configurações que fazem sentido noutro sítio",
+    "Importar encontra cada conversa pelos emails (assunto, remetente e hora), porque os identificadores mudam entre o Outlook clássico e o Microsoft 365, aplica as que ainda não existem quando aparecerem, não mexe no que já mudaste e dá para desfazer no Histórico. Nas duas versões",
+    "Ajuda, guia e testes"
   ],
-  "engine": "e3022b26dd38"
+  "engine": "7c90209ff1bc"
 }
