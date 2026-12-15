@@ -1,11 +1,10 @@
 {
-  "version": "0.2.41",
-  "published": "2026-12-14",
+  "version": "0.2.42",
+  "published": "2026-12-15",
   "notes": [
-    "Nas Configurações, Trazer dados de outra instalação: exporta o que é teu (feitos, adiados, notas, tarefas, watchlist) e as configurações, e importa-o noutra, por exemplo da app do PC para a versão do Claude, com Desfazer",
-    "Trazer dados de outra instalação (Configurações): Exportar guarda um ficheiro com o que é teu (feitos, adiados, notas, tarefas, watchlist, nível, emails relacionados, mensagens ignoradas) e as configurações que fazem sentido noutro sítio",
-    "Importar encontra cada conversa pelos emails (assunto, remetente e hora), porque os identificadores mudam entre o Outlook clássico e o Microsoft 365, aplica as que ainda não existem quando aparecerem, não mexe no que já mudaste e dá para desfazer no Histórico. Nas duas versões",
-    "Ajuda, guia e testes"
+    "Na versão do Claude, o rascunho de resposta deixa de ter espaço a mais entre as linhas",
+    "Versão do Claude: o rascunho deixa de ter espaço a dobrar entre linhas. As linhas seguidas ficam no mesmo parágrafo e uma linha em branco só separa parágrafos (o Outlook já dá margem a cada parágrafo). Testes",
+    "Testes: o aviso de segurança do Outlook já não depende da política do PC"
   ],
-  "engine": "7c90209ff1bc"
+  "engine": "12f7d70c2653"
 }
