@@ -1,10 +1,18 @@
 {
-  "version": "0.2.42",
-  "published": "2026-12-15",
+  "version": "0.2.43",
+  "published": "2026-12-21",
   "notes": [
-    "Na versão do Claude, o rascunho de resposta deixa de ter espaço a mais entre as linhas",
-    "Versão do Claude: o rascunho deixa de ter espaço a dobrar entre linhas. As linhas seguidas ficam no mesmo parágrafo e uma linha em branco só separa parágrafos (o Outlook já dá margem a cada parágrafo). Testes",
-    "Testes: o aviso de segurança do Outlook já não depende da política do PC"
+    "Imagens dentro do texto dos emails (tabelas, capturas de ecrã): aparecem na Conversa, por baixo da mensagem (clicar amplia), e a IA também as vê com o Claude",
+    "Desliga em Configurações se não quiseres",
+    "Imagens dentro do texto dos emails (tabelas, capturas de ecrã): aparecem na Conversa por baixo da mensagem, em \"Imagens no email\" (clicar amplia), e a IA vê-as com o Claude (página do Claude, API ou Claude Code)",
+    "Com outra IA é avisada de que há imagens que não vê. Opção em Configurações: \"A IA vê as imagens dentro do email\". Na versão do Claude, as imagens leem-se pelo connector e guardam-se só no browser",
+    "Na app do PC, pelo Outlook (ou pela Graph). Testes",
+    "Versão do Claude mais rápida: abrir um email já não espera pelo fim da análise (a fila tem prioridade e a análise cede a vez enquanto espera por um lote do Microsoft 365 ou da IA, só sem transação aberta)",
+    "A análise corre em blocos de 8 conversas e a lista vai recarregando",
+    "Os pedidos ao abrir um email fazem-se em paralelo",
+    "Configurações > avançadas > Tempos (diagnóstico). Novidades Claude 23. Testes",
+    "Versão do Claude: a linha vazia entre parágrafos do rascunho passa a ser <p>&nbsp;</p>, como na app do PC (o Outlook mostrava <p><br></p> com duas linhas de altura e o espaço ficava a dobrar). Testes",
+    "Versão do Claude: no rascunho volta a haver uma linha vazia entre parágrafos (o Outlook não dá margem aos parágrafos), sem espaço extra à volta das listas (essas já têm margem). Testes"
   ],
-  "engine": "12f7d70c2653"
+  "engine": "97d4caddf50b"
 }
