@@ -1,13 +1,10 @@
 {
-  "version": "0.2.44",
+  "version": "0.2.45",
   "published": "2026-12-21",
   "notes": [
-    "Imagens dentro do email: as que já vinham nas mensagens anteriores ou nas assinaturas ficam recolhidas, e a IA passa a usar só as novas (antes misturava tabelas antigas)",
-    "Imagens dentro do email: as que já vinham nas últimas mensagens da conversa (histórico copiado, assinaturas) ficam recolhidas na Conversa e já não vão para a IA, que antes usava as tabelas antigas em vez das novas",
-    "A IA é avisada de que as imagens fazem parte do pedido, pela ordem do texto. Até 8 imagens por email. Na versão do Claude, os pedidos deste email e das mensagens anteriores vão no mesmo lote. Autoteste e testes",
-    "Versão do Claude: as imagens dentro do email passam a vir mesmo (o read_resource de uma página só dá os bytes com ?as=bytes, num bloco resource",
-    "Sem isso vinha só texto e ficava guardado \"sem imagens\"). Se o email tem imagens e nenhuma vem, a Conversa diz porquê, com Tentar outra vez, e não fica guardado",
-    "A análise não as volta a pedir durante 10 min. Testes"
+    "Emails com caracteres estragados (por exemplo, um emoji cortado ao meio) já não fazem parar a análise",
+    "Esse carácter aparece como um sinal de substituição",
+    "Emails com caracteres estragados (metade de um emoji, vindos do Outlook clássico) já não fazem parar a análise: o texto das fontes de email (assunto, remetente, destinatários, início do texto, anexos, corpo) é limpo num só sítio e o carácter estragado passa a aparecer como �. Tes"
   ],
   "engine": "97d4caddf50b"
 }
