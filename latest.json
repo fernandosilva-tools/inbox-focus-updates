@@ -4,9 +4,7 @@
   "notes": [
     "Atualizar passa a refazer os resumos desatualizados, tal como abrir o email",
     "Começa pelos mais urgentes e recentes",
-    "Se a IA não responder, diz no fim quantos emails ficaram sem resumo novo e porquê",
-    "Atualizar passa a refazer os resumos desatualizados que abrir o email já refazia, começa pelos mais urgentes e recentes e, se a IA não responder, diz no fim quantos emails ficaram sem resumo novo e porquê. Na versão do Claude, se a IA recusar por excesso de pedidos, espera e tent",
-    "Versão do Claude: o rascunho deixa de ter espaço a mais entre parágrafos no Outlook clássico. Cada linha passa a ser um <div> em vez de <p>: o Outlook (motor do Word) dava a cada <p> espaço automático antes e depois, que se somava às linhas vazias (medido no Word: 27,6 pt por par"
+    "Se a IA não responder, diz no fim quantos emails ficaram sem resumo novo e porquê"
   ],
   "engine": "97d4caddf50b"
 }
