@@ -5,13 +5,7 @@
     "Os botões passam a dizer Marcar como lido e Marcar como não lido",
     "O contador Não lidos e as categorias contam agora a vista aberta (em Todos, contam todas as conversas)",
     "O total Fechados conta cada conversa uma só vez",
-    "O contador do topo diz emails por ler, porque conta emails e não conversas",
-    "Os contadores Não lidos e das categorias passam a contar a vista aberta, o total Fechados conta cada conversa uma só vez e o contador do topo diz \"emails por ler\"",
-    "Os botões Lido e Não lido passam a dizer Marcar como lido e Marcar como não lido",
-    "Versão do Claude: a IA lê o texto dos anexos (PDF, Word, Excel, PowerPoint) e respondes a convites na app, com confirmação antes de enviar",
-    "As reuniões que se repetem respondem-se no Outlook, para a resposta contar para todos os dias. Testes",
-    "Versão do Claude: Lido e Não lido passam a marcar mesmo no Outlook, tal como Feito, Arquivar e Apagar",
-    "Clicar num anexo abre o email no Outlook na web. Um email que pede recibo de leitura não é marcado (podia enviar o recibo): a app avisa e deixa abri-lo no Outlook. Testes"
+    "O contador do topo diz emails por ler, porque conta emails e não conversas"
   ],
   "engine": "97d4caddf50b"
 }
