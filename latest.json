@@ -1,8 +1,9 @@
 {
-  "version": "0.2.49",
+  "version": "0.2.50",
   "published": "2026-12-22",
   "notes": [
-    "A resposta sugerida já não dá por concluído o que só está prometido (por exemplo, um ticket ainda aberto): deixa um espaço entre parênteses retos para preencheres o estado antes de enviar"
+    "Nas Configurações, Guardar está sempre à vista no topo e só fica ativo quando mudas alguma coisa",
+    "Na versão do Claude, mudar a língua para português já fica gravado (a app voltava a inglês)"
   ],
   "engine": "97d4caddf50b"
 }
