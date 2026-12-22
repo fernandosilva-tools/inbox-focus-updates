@@ -1,10 +1,12 @@
 {
-  "version": "0.2.45",
-  "published": "2026-12-21",
+  "version": "0.2.46",
+  "published": "2026-12-22",
   "notes": [
-    "Emails com caracteres estragados (por exemplo, um emoji cortado ao meio) já não fazem parar a análise",
-    "Esse carácter aparece como um sinal de substituição",
-    "Emails com caracteres estragados (metade de um emoji, vindos do Outlook clássico) já não fazem parar a análise: o texto das fontes de email (assunto, remetente, destinatários, início do texto, anexos, corpo) é limpo num só sítio e o carácter estragado passa a aparecer como �. Tes"
+    "Atualizar passa a refazer os resumos desatualizados, tal como abrir o email",
+    "Começa pelos mais urgentes e recentes",
+    "Se a IA não responder, diz no fim quantos emails ficaram sem resumo novo e porquê",
+    "Atualizar passa a refazer os resumos desatualizados que abrir o email já refazia, começa pelos mais urgentes e recentes e, se a IA não responder, diz no fim quantos emails ficaram sem resumo novo e porquê. Na versão do Claude, se a IA recusar por excesso de pedidos, espera e tent",
+    "Versão do Claude: o rascunho deixa de ter espaço a mais entre parágrafos no Outlook clássico. Cada linha passa a ser um <div> em vez de <p>: o Outlook (motor do Word) dava a cada <p> espaço automático antes e depois, que se somava às linhas vazias (medido no Word: 27,6 pt por par"
   ],
   "engine": "97d4caddf50b"
 }
