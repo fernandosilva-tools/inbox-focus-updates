@@ -1,11 +1,9 @@
 {
-  "version": "0.2.47",
+  "version": "0.2.48",
   "published": "2026-12-22",
   "notes": [
-    "Os botões passam a dizer Marcar como lido e Marcar como não lido",
-    "O contador Não lidos e as categorias contam agora a vista aberta (em Todos, contam todas as conversas)",
-    "O total Fechados conta cada conversa uma só vez",
-    "O contador do topo diz emails por ler, porque conta emails e não conversas"
+    "Os resumos, a última mensagem e as tarefas saem sempre na língua da app, também quando respondeste por último",
+    "Em português, a IA escreve em português de Portugal e trata-te por tu"
   ],
   "engine": "97d4caddf50b"
 }
