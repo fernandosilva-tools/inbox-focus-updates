@@ -1,9 +1,8 @@
 {
-  "version": "0.2.52",
+  "version": "0.2.53",
   "published": "2026-12-23",
   "notes": [
-    "Na versão do Claude, os convites para reuniões presenciais (sem Teams) já aparecem como convites, com data, local e botões para responder",
-    "Na versão do Claude, as Configurações vão buscar a tua assinatura aos emails enviados e mostram-na tal como vai no rascunho: só texto, negrito, itálico e links, sem logótipo nem cores, porque o Microsoft 365 não os aceita"
+    "Na versão do Claude, quando uma reunião presencial muda de data ou hora, o convite novo já aparece como convite, com a data certa e os botões para responder"
   ],
   "engine": "97d4caddf50b"
 }
