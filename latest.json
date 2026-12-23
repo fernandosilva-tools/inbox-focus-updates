@@ -1,9 +1,9 @@
 {
-  "version": "0.2.50",
-  "published": "2026-12-22",
+  "version": "0.2.51",
+  "published": "2026-12-23",
   "notes": [
-    "Nas Configurações, Guardar está sempre à vista no topo e só fica ativo quando mudas alguma coisa",
-    "Na versão do Claude, mudar a língua para português já fica gravado (a app voltava a inglês)"
+    "Os logótipos e banners da assinatura ficam recolhidos nas imagens do email, também na primeira mensagem de alguém numa conversa",
+    "A resposta sugerida tem em conta as tarefas que marcaste como feitas: se já está concluído, diz que está e pede para testarem"
   ],
   "engine": "97d4caddf50b"
 }
