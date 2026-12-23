@@ -1,9 +1,9 @@
 {
-  "version": "0.2.51",
+  "version": "0.2.52",
   "published": "2026-12-23",
   "notes": [
-    "Os logótipos e banners da assinatura ficam recolhidos nas imagens do email, também na primeira mensagem de alguém numa conversa",
-    "A resposta sugerida tem em conta as tarefas que marcaste como feitas: se já está concluído, diz que está e pede para testarem"
+    "Na versão do Claude, os convites para reuniões presenciais (sem Teams) já aparecem como convites, com data, local e botões para responder",
+    "Na versão do Claude, as Configurações vão buscar a tua assinatura aos emails enviados e mostram-na tal como vai no rascunho: só texto, negrito, itálico e links, sem logótipo nem cores, porque o Microsoft 365 não os aceita"
   ],
   "engine": "97d4caddf50b"
 }
