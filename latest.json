@@ -1,8 +1,8 @@
 {
-  "version": "0.2.53",
-  "published": "2026-12-23",
+  "version": "0.2.54",
+  "published": "2026-12-28",
   "notes": [
-    "Na versão do Claude, quando uma reunião presencial muda de data ou hora, o convite novo já aparece como convite, com a data certa e os botões para responder"
+    "Na versão do Claude, os emails que marcas como lidos ou não lidos no Outlook ficam iguais na app depois de Atualizar, também os mais antigos"
   ],
   "engine": "97d4caddf50b"
 }
