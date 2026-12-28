@@ -1,8 +1,9 @@
 {
-  "version": "0.2.54",
+  "version": "0.2.55",
   "published": "2026-12-28",
   "notes": [
-    "Na versão do Claude, os emails que marcas como lidos ou não lidos no Outlook ficam iguais na app depois de Atualizar, também os mais antigos"
+    "Marcar como Spam passa a marcar também como lido, tal como o Feito",
+    "Ao desfazer pelo Histórico, o email volta à Inbox e a não lido"
   ],
   "engine": "97d4caddf50b"
 }
